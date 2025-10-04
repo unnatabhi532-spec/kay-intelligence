@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kay Intelligence</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0; padding: 0; background: #f4f6f8; color: #333;
+  }
+  header {
+    background: #004d99;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  header h1 {
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+  nav a {
+    color: white;
+    margin-left: 1.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+  }
+  nav a:hover {
+    color: #ffd600;
+  }
+  .hero {
+    background: #0073e6;
+    color: white;
+    text-align: center;
+    padding: 4rem 1rem;
+  }
+  .hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  .hero p {
+    font-size: 1.2rem;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.4;
+  }
+  .container {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 1rem;
+  }
+  section {
+    margin-bottom: 3rem;
+  }
+  h3 {
+    color: #004d99;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+  }
+  .services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.8rem;
+    justify-content: center;
+  }
+  .card {
+    background: white;
+    padding: 1.8rem;
+    border-radius: 10px;
+    flex: 1 1 320px;
+    box-shadow: 0 3px 12px rgb(0 0 0 / 0.12);
+    text-align: center;
+    transition: transform 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgb(0 0 0 / 0.2);
+  }
+  .card svg {
+    margin-bottom: 1rem;
+  }
+  .card h4 {
+    margin-bottom: 0.8rem;
+    color: #004d99;
+  }
+  .card p {
+    font-size: 1rem;
+    line-height: 1.4;
+    color: #555;
+  }
+  #contact {
+    max-width: 450px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  #contact p {
+    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+  }
+  #contact a {
+    color: #004d99;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  #contact a:hover {
+    color: #0073e6;
+    text-decoration: underline;
+  }
+  footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #222;
+    color: #aaa;
+    font-size: 0.9rem;
+  }
+  @media (max-width: 700px) {
+    nav {
+      display: none;
+    }
+    .services {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Kay Intelligence</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Revolutionizing Business with AI</h2>
+  <p>Founded in 2022, Kay Intelligence delivers advanced AI solutions online, including stock market trading, AI-powered trailers, animated videos, and a broad range of AI services to automate, analyze, and innovate for your business.</p>
+</section>
+
+<div class="container">
+
+  <section id="services">
+    <h3>Our Services</h3>
+    <div class="services">
+      
+      <div class="card">
+        <svg width="60" height="60" fill="#004d99" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2L2 21h20L12 2z"></path>
+        </svg>
+        <h4>Trading Services</h4>
+        <p>Expert trading in Indian and foreign stock markets, offered through a dedicated section to meet your investment goals.</p>
+      </div>
+
+      <div class="card">
+        <svg width="60" height="60" fill="#004d99" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 4h16v2H4zm0 4h10v2H4zm0 4h16v2H4zm0 4h10v2H4z"></path>
+        </svg>
+        <h4>AI Trailer & Video Creation</h4>
+        <p>Bringing ideas to life with AI-driven trailers and animated videos crafted for impact and engagement.</p>
+      </div>
+
+      <div class="card">
+        <svg width="60" height="60" fill="#004d99" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+        </svg>
+        <h4>Comprehensive AI Solutions</h4>
+        <p>Wide-ranging AI services designed to automate processes, provide deep analytics, and innovate across industries.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>Contact Us</h3>
+    <p>Email: <a href="mailto:officials.infosolution@gmail.com">officials.infosolution@gmail.com</a></p>
+  </section>
+
+</div>
+
+<footer>
+  &copy; 2025 Kay Intelligence. All rights reserved.
+</footer>
+
+</body>
+</html>
